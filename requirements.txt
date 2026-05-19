@@ -1,0 +1,50 @@
+# ─────────────────────────────────────────────────────────
+# Dependencias del Procesador de Manifiestos y Facturas
+# ─────────────────────────────────────────────────────────
+# Instalar con: pip install -r requirements.txt
+#
+# ¿QUÉ NECESITAS INSTALAR?
+#
+# Para PDFs con texto, Excel y Word:
+#   → Solo este requirements.txt (nada extra)
+#
+# Para PDFs escaneados e imágenes (OCR):
+#   OPCIÓN A — easyocr (recomendado, sin instalación externa):
+#     pip install easyocr
+#     (descarga ~150 MB de modelos la primera vez)
+#
+#   OPCIÓN B — Tesseract OCR (más rápido, instalación externa):
+#     Descarga: https://github.com/UB-Mannheim/tesseract/wiki
+#     Instala con idiomas Español e Inglés, luego reinicia la app
+#
+# Para mayor precisión con IA (opcional):
+#   Configura una API Key de Anthropic en ⚙ Configuración de la app
+# ─────────────────────────────────────────────────────────
+
+# API de Inteligencia Artificial (OPCIONAL — mayor precisión de extracción)
+anthropic>=0.25.0
+
+# Procesamiento de Excel
+pandas>=2.0.0
+openpyxl>=3.1.2
+xlrd>=2.0.1
+
+# Extracción de texto en PDF
+pdfplumber>=0.10.3
+
+# OCR para imágenes y PDFs escaneados
+Pillow>=10.0.0
+pytesseract>=0.3.10
+
+# Conversión PDF -> Imagen (fallback para PDFs escaneados)
+pdf2image>=1.17.0
+
+# Procesamiento de documentos Word
+python-docx>=1.1.0
+
+# Traducción offline inglés → español (sin costo, sin API key)
+# El paquete de idioma (~100 MB) se descarga automáticamente la primera vez
+argostranslate>=1.9.0
+
+# Utilidades
+python-dateutil>=2.8.2
